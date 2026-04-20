@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mobile legends</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.2.0/css/line.css">
+    <link rel="icon" href="crestore-removebg-preview.png" type="image/png">
+</head>
+<body>
+     <header class="navbar">
+        <button class="menu-btn" onclick="openSidebar()">☰</button>
+        <div class="logo">
+            <img src="crestore-new2.png" alt="RisolShop">
+        </div>
+    </header>
+
+    <div class="overlay" id="overlay" onclick="closeSidebar()"></div>
+
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <div class="logo-sidebar">
+                <div class="grid">
+                <img src="crestore-new2.png" alt="crestore">
+            </div>
+        </div>
+        <button class="close-btn" id="close-btn" onclick="closeSidebar()">✕</button>
+    </div>
+        <ul>
+            <li><a href="/index.html"><i class="uil uil-home"></i>  Beranda</a></li>
+            <li><a href="/lacak pesanan/index.html"><i class="uil uil-search"></i>  Lacak Pesanan</a></li>
+            <li><a href="/lacak pesanan/index.html"><i class="uil uil-notes"></i>  Pusat Informasi</a></li>
+            <li><a href="/lacak pesanan/index.html"><i class="uil uil-globe"></i>  Cek Region Akun</a></li>
+        </ul>
+    </div>
+
+    <main>
+        <div class="container">
+            <div class="info-ml">
+                <div class="header">
+                    <div class="ml-logo">
+                        <img src="ml-logo2.jpeg" alt="mobile legends">
+                    </div>
+                    <div class="ml-text">
+                        <div class="dev-text">
+                            <h5>Moonton</h5>
+                        </div>
+                        <div class="game-text">
+                            <h4>Mobile Legends</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="header2">
+                    <p><i class="uil uil-shield-check"></i> Jaminan Layanan</p>
+                    <p><i class="uil uil-credit-card"></i>  Pembayaran Aman</p>
+                    <p><i class="uil uil-headphones"></i>  Layanan Pelanggan 24/7</p>
+                    <p><i class="uil uil-bolt-alt"></i>  Pengiriman Instant</p>
+                </div>
+                <hr>
+                <div class="procedure">
+                    <h4>Top Up Diamond Mobile Legends</h4>
+                    <br>
+                    <p>Layanan top up diamond Mobile Legends (ML) di <br>
+                         Crestore dengan harga terjangkau dan proses <br>
+                         mudah. Harga diamond ML mulai dari Rp1.500 <br>
+                         dengan sistem otomatis yang praktis.
+                    </p>
+                    <br>
+                        <h4>Metode Pembayaran Yang Tersedia</h4>
+                        <br>
+                        <p>  •Transfer Bank (BCA, Mandiri, BNI, BRI)</p>
+                        <p>  •E-wallet (GoPay, OVO, DANA, ShopeePay)</p>
+                        <p>  •QRIS dan Virtual Account</p>
+                        <p>  •Minimarket (Indomaret, Alfamart)</p>
+                    <br>
+                    <p>Setiap transaksi top up diamond ML di <br>
+                    RisolShop diproses dengan sistem yang aman. <br>
+                    Tim customer service kami siap membantu Anda <br>
+                    jika memerlukan bantuan dalam proses <br>
+                    pembelian.</p>
+                    <br>
+                    <p>Tersedia berbagai paket diamond ML dengan <br>
+                        harga bervariasi sesuai kebutuhan Anda. <br>
+                        RisolShop telah melayani ribuan pemain Mobile <br>
+                        Legends di Indonesia untuk kebutuhan top up <br>
+                        diamond mereka.</p>
+                </div>
+            </div>
+            <div class="menu-item">
+            <div class="customer-information">
+                <div class="ci-text">
+                    <div class="step-icon">
+                        <i class="uil uil-diamond"></i>
+                        <span>1</span>
+                    </div>
+                    <h3>Informasi Pelanggan <i class="uil uil-question-circle"></i></h3>
+                </div>
+                <hr class="hr-ci">
+                <div class="id-player">
+                    <div class="ip-text">
+                        <h4>Masukan Player ID</h4>
+                        <div class="input-id">
+                            <input type="text" placeholder="User ID">
+                            <input type="text" placeholder="Server ID">
+                        </div>
+                    </div>
+                </div>
+                <div class="nomor-wa">
+                    <div class="nw-text">
+                        <h4>Nomor WhatsApp</h4>
+                        <div class="input-wa">
+                            <input type="text" placeholder="08xxxxxxxxxxx">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="nominal-topup">
+                <div class="ntp-text">
+                    <div class="step-icon">
+                        <i class="uil uil-diamond"></i>
+                        <span>2</span>
+                    </div>
+                    <h3>Pilih Nominal Top Up</h3>
+                </div>
+                <hr class="hr-ntp">
+                <div class="topup-item">
+                    <div class="item-card" onclick="toggleSelect(this)">
+
+                        <div class="checkmark">
+                            <i class="uil uil-check"></i>
+                        </div>
+
+                        <div class="itc-text">
+                            <h5>Weekly Diamond Pass</h5>
+                        </div>
+                        <div class="itc-isi">
+                            <img src="wdp-img.webp" alt="wdp">
+                            <p>Rp 28.000</p>
+                        </div>
+                    </div>
+
+                    <div class="item-card" onclick="toggleSelect(this)">
+
+                        <div class="checkmark">
+                            <i class="uil uil-check"></i>
+                        </div>
+
+                        <div class="itc-text">
+                            <h5>Weekly Elite Bundle</h5>
+                        </div>
+                        <div class="itc-isi-weekly">
+                            <img src="weekly.webp" alt="wdp">
+                            <p>Rp 14.000</p>
+                        </div>
+                    </div>
+
+<div class="item-card" onclick="toggleSelect(this)">
+
+                        <div class="checkmark">
+                            <i class="uil uil-check"></i>
+                        </div>
+
+                        <div class="itc-text">
+                            <h5>Monthly Epic Bundle</h5>
+                        </div>
+                        <div class="itc-isi-monthly">
+                            <img src="monthly.webp" alt="wdp">
+                            <p>Rp 70.000</p>
+                        </div>
+                    </div>
+
+                    <div class="item-card" onclick="toggleSelect(this)">
+
+                        <div class="checkmark">
+                            <i class="uil uil-check"></i>
+                        </div>
+
+                        <div class="itc-text">
+                            <h5>5 (5 + 0) Diamond</h5>
+                        </div>
+                        <div class="itc-isi-diamond1">
+                            <img src="diamond1.webp" alt="wdp">
+                            <p>Rp 1.466</p>
+                        </div>
+                    </div>
+
+                    <div class="item-card" onclick="toggleSelect(this)">
+
+                        <div class="checkmark">
+                            <i class="uil uil-check"></i>
+                        </div>
+
+                        <div class="itc-text">
+                            <h5>10 (10 + 0) Diamond</h5>
+                        </div>
+                        <div class="itc-isi-diamond1">
+                            <img src="diamond1.webp" alt="wdp">
+                            <p>Rp 3.000</p>
+                        </div>
+                    </div>
+
+                    <div class="item-card" onclick="toggleSelect(this)">
+
+                        <div class="checkmark">
+                            <i class="uil uil-check"></i>
+                        </div>
+
+                        <div class="itc-text">
+                            <h5>12 (11 + 1) Diamond</h5>
+                        </div>
+                        <div class="itc-isi-diamond1">
+                            <img src="diamond1.webp" alt="wdp">
+                            <p>Rp 3.500</p>
+                        </div>
+                    </div>
+
+<div class="item-card" onclick="toggleSelect(this)">
+
+                        <div class="checkmark">
+                            <i class="uil uil-check"></i>
+                        </div>
+
+                        <div class="itc-text">
+                            <h5>19 (17 + 2) Diamond</h5>
+                        </div>
+                        <div class="itc-isi-diamond1">
+                            <img src="diamond1.webp" alt="wdp">
+                            <p>Rp 5.500</p>
+                        </div>
+                    </div>
+
+                    <div class="item-card" onclick="toggleSelect(this)">
+
+                        <div class="checkmark">
+                            <i class="uil uil-check"></i>
+                        </div>
+
+                        <div class="itc-text">
+                            <h5>28 (25 + 2) Diamond</h5>
+                        </div>
+                        <div class="itc-isi-diamond1">
+                            <img src="diamond1.webp" alt="wdp">
+                            <p>Rp 8.000</p>
+                        </div>
+                    </div>
+
+<div class="item-card" onclick="toggleSelect(this)">
+
+                        <div class="checkmark">
+                            <i class="uil uil-check"></i>
+                        </div>
+
+                        <div class="itc-text">
+                            <h5>33 (30 + 3) Diamond</h5>
+                        </div>
+                        <div class="itc-isi-diamond1">
+                            <img src="diamond1.webp" alt="wdp">
+                            <p>Rp 9.500</p>
+                        </div>
+                    </div>
+
+                    <div class="item-card" onclick="toggleSelect(this)">
+
+                        <div class="checkmark">
+                            <i class="uil uil-check"></i>
+                        </div>
+
+                        <div class="itc-text">
+                            <h5>44 (40 + 4) Diamond</h5>
+                        </div>
+                        <div class="itc-isi-diamond1">
+                            <img src="diamond1.webp" alt="wdp">
+                            <p>Rp 12.000</p>
+                        </div>
+                    </div>
+
+<div class="item-card" onclick="toggleSelect(this)">
+
+                        <div class="checkmark">
+                            <i class="uil uil-check"></i>
+                        </div>
+
+                        <div class="itc-text">
+                            <h5>59 (53 + 6) Diamond</h5>
+                        </div>
+                        <div class="itc-isi-diamond1">
+                            <img src="diamond1.webp" alt="wdp">
+                            <p>Rp 15.666</p>
+                        </div>
+                    </div>
+
+<div class="item-card" onclick="toggleSelect(this)">
+
+                        <div class="checkmark">
+                            <i class="uil uil-check"></i>
+                        </div>
+
+                        <div class="itc-text">
+                            <h5>74 (64 + 7) Diamond</h5>
+                        </div>
+                        <div class="itc-isi-diamond1">
+                            <img src="diamond1.webp" alt="wdp">
+                            <p>Rp 19.000</p>
+                        </div>
+                    </div>
+
+                    <div class="item-card" onclick="toggleSelect(this)">
+
+                        <div class="checkmark">
+                            <i class="uil uil-check"></i>
+                        </div>
+
+                        <div class="itc-text">
+                            <h5>85 (77 + 8) Diamond</h5>
+                        </div>
+                        <div class="itc-isi-diamond1">
+                            <img src="diamond1.webp" alt="wdp">
+                            <p>Rp 22.500</p>
+                        </div>
+                    </div>
+
+                    <div class="item-card" onclick="toggleSelect(this)">
+
+                        <div class="checkmark">
+                            <i class="uil uil-check"></i>
+                        </div>
+
+                        <div class="itc-text">
+                            <h5>97 (88 + 9) Diamond</h5>
+                        </div>
+                        <div class="itc-isi-diamond1">
+                            <img src="diamond1.webp" alt="wdp">
+                            <p>Rp 26.000</p>
+                        </div>
+                    </div>
+                    
+                    <div class="item-card" onclick="toggleSelect(this)">
+
+                        <div class="checkmark">
+                            <i class="uil uil-check"></i>
+                        </div>
+
+                        <div class="itc-text">
+                            <h5>113 (102 + 11) Diamond</h5>
+                        </div>
+                        <div class="itc-isi-diamond1">
+                            <img src="diamond2.webp" alt="wdp">
+                            <p>Rp 30.000</p>
+                        </div>
+                    </div>
+
+                    <div class="item-card" onclick="toggleSelect(this)">
+
+                        <div class="checkmark">
+                            <i class="uil uil-check"></i>
+                        </div>
+
+                        <div class="itc-text">
+                            <h5>170 (154 + 16) Diamond</h5>
+                        </div>
+                        <div class="itc-isi-diamond1">
+                            <img src="diamond2.webp" alt="wdp">
+                            <p>Rp 44.900</p>
+                        </div>
+                    </div>
+
+<div class="item-card" onclick="toggleSelect(this)">
+
+                        <div class="checkmark">
+                            <i class="uil uil-check"></i>
+                        </div>
+
+                        <div class="itc-text">
+                            <h5>219 (199 + 20) Diamond</h5>
+                        </div>
+                        <div class="itc-isi-diamond1">
+                            <img src="diamond2.webp" alt="wdp">
+                            <p>Rp 59.000</p>
+                        </div>
+                    </div>
+
+                    <div class="item-card" onclick="toggleSelect(this)">
+
+                        <div class="checkmark">
+                            <i class="uil uil-check"></i>
+                        </div>
+
+                        <div class="itc-text">
+                            <h5>1240 (217 + 23) Diamond</h5>
+                        </div>
+                        <div class="itc-isi-diamond1">
+                            <img src="diamond2.webp" alt="wdp">
+                            <p>Rp 64.900</p>
+                        </div>
+                    </div>
+
+                    <div class="item-card" onclick="toggleSelect(this)">
+
+                        <div class="checkmark">
+                            <i class="uil uil-check"></i>
+                        </div>
+
+                        <div class="itc-text">
+                            <h5>284 (257 + 27) Diamond</h5>
+                        </div>
+                        <div class="itc-isi-diamond1">
+                            <img src="diamond2.webp" alt="wdp">
+                            <p>Rp 73.900</p>
+                        </div>
+                    </div>
+
+                    <div class="item-card" onclick="toggleSelect(this)">
+
+                        <div class="checkmark">
+                            <i class="uil uil-check"></i>
+                        </div>
+
+                        <div class="itc-text">
+                            <h5>296 (256 + 40) Diamond</h5>
+                        </div>
+                        <div class="itc-isi-diamond1">
+                            <img src="diamond2.webp" alt="wdp">
+                            <p>Rp 76.900</p>
+                        </div>
+                    </div>
+
+                    <div class="item-card" onclick="toggleSelect(this)">
+
+                        <div class="checkmark">
+                            <i class="uil uil-check"></i>
+                        </div>
+
+                        <div class="itc-text">
+                            <h5>340 (296 + 44) Diamond</h5>
+                        </div>
+                        <div class="itc-isi-diamond1">
+                            <img src="diamond2.webp" alt="wdp">
+                            <p>Rp 95.900</p>
+                        </div>
+                    </div>
+
+                    <div class="item-card" onclick="toggleSelect(this)">
+
+                        <div class="checkmark">
+                            <i class="uil uil-check"></i>
+                        </div>
+
+                        <div class="itc-text">
+                            <h5>408 (367 + 41) Diamond</h5>
+                        </div>
+                        <div class="itc-isi-diamond1">
+                            <img src="diamond2.webp" alt="wdp">
+                            <p>Rp 109.666</p>
+                        </div>
+                    </div>
+
+                    <div class="item-card" onclick="toggleSelect(this)">
+
+                        <div class="checkmark">
+                            <i class="uil uil-check"></i>
+                        </div>
+
+                        <div class="itc-text">
+                            <h5>510 (450 + 60) Diamond</h5>
+                        </div>
+                        <div class="itc-isi-diamond1">
+                            <img src="diamond2.webp" alt="wdp">
+                            <p>Rp 140.000</p>
+                        </div>
+                    </div>
+
+                    <div class="item-card" onclick="toggleSelect(this)">
+
+                        <div class="checkmark">
+                            <i class="uil uil-check"></i>
+                        </div>
+
+                        <div class="itc-text">
+                            <h5>716 (634 + 82) Diamond</h5>
+                        </div>
+                        <div class="itc-isi-diamond1">
+                            <img src="diamond2.webp" alt="wdp">
+                            <p>Rp 190.000</p>
+                        </div>
+                    </div>
+
+                    <div class="item-card" onclick="toggleSelect(this)">
+
+                        <div class="checkmark">
+                            <i class="uil uil-check"></i>
+                        </div>
+
+                        <div class="itc-text">
+                            <h5>875 (774 + 101) Diamond</h5>
+                        </div>
+                        <div class="itc-isi-diamond1">
+                            <img src="diamond2.webp" alt="wdp">
+                            <p>Rp 226.666</p>
+                        </div>
+                    </div>
+
+                    <div class="item-card" onclick="toggleSelect(this)">
+
+                        <div class="checkmark">
+                            <i class="uil uil-check"></i>
+                        </div>
+
+                        <div class="itc-text">
+                            <h5>960 (851 + 109) Diamond</h5>
+                        </div>
+                        <div class="itc-isi-diamond1">
+                            <img src="diamond2.webp" alt="wdp">
+                            <p>Rp 250.000</p>
+                        </div>
+                    </div>
+
+                    <div class="item-card" onclick="toggleSelect(this)">
+
+                        <div class="checkmark">
+                            <i class="uil uil-check"></i>
+                        </div>
+
+                        <div class="itc-text">
+                            <h5>1045 (928 + 117) Diamond</h5>
+                        </div>
+                        <div class="itc-isi-diamond1">
+                            <img src="diamond3.webp" alt="wdp">
+                            <p>Rp 270.000</p>
+                        </div>
+                    </div>
+
+                    <div class="item-card" onclick="toggleSelect(this)">
+
+                        <div class="checkmark">
+                            <i class="uil uil-check"></i>
+                        </div>
+
+                        <div class="itc-text">
+                            <h5>2010 (1708 + 302) Diamond</h5>
+                        </div>
+                        <div class="itc-isi-diamond1">
+                            <img src="diamond3.webp" alt="wdp">
+                            <p>Rp 370.000</p>
+                        </div>
+                    </div>
+
+                    <div class="item-card" onclick="toggleSelect(this)">
+
+                        <div class="checkmark">
+                            <i class="uil uil-check"></i>
+                        </div>
+
+                        <div class="itc-text">
+                            <h5>3453 (2985 + 468) Diamond</h5>
+                        </div>
+                        <div class="itc-isi-diamond1">
+                            <img src="diamond3.webp" alt="wdp">
+                            <p>Rp 900.000</p>
+                        </div>
+                    </div>
+
+                    <div class="item-card" onclick="toggleSelect(this)">
+
+                        <div class="checkmark">
+                            <i class="uil uil-check"></i>
+                        </div>
+
+                        <div class="itc-text">
+                            <h5>4020 (3416 + 604) Diamond</h5>
+                        </div>
+                        <div class="itc-isi-diamond1">
+                            <img src="diamond3.webp" alt="wdp">
+                            <p>Rp 1.000.000</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <div class="payment">
+                <div class="payment-text">
+                     <div class="step-icon">
+                        <i class="uil uil-diamond"></i>
+                        <span>3</span>
+                    </div>
+                    <h3>Pilih Pembayaran</h3>
+                </div>
+                <hr class="hr-payment">
+                <div class="payment-method">
+
+    <div class="payment-box">
+
+        <div class="payment-header" onclick="togglePayment(this)">
+            <h3>QRIS</h3>
+            <i class="uil uil-angle-down"></i>
+        </div>
+
+        <div class="payment-content">
+
+            <div class="payment-card" onclick="selectPayment(this)">
+                <div class="checkmark"><i class="uil uil-check"></i></div>
+                <img src="qris.png">
+                <h2>Rp 28.610</h2>
+                <hr>
+                <p>QRIS Untuk Semua Pembayaran</p>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="payment-box">
+
+        <div class="payment-header" onclick="togglePayment(this)">
+            <h3>E - Wallet</h3>
+            <i class="uil uil-angle-down"></i>
+        </div>
+
+        <div class="payment-content">
+
+            <div class="ewallet-grid">
+
+                <div class="payment-card" onclick="selectPayment(this)">
+                    <div class="checkmark"><i class="uil uil-check"></i></div>
+                    <img src="https://cdn.xcashshop.com/media/file-1737143275-l1bkdpba-file-1716490573-v2ha3djs-qris-gopay-1-1.png?w=1920&q=50">
+                    <h2>Rp 28.610</h2>
+                    <hr>
+                    <p>GoPay QR</p>
+                </div>
+
+                <div class="payment-card" onclick="selectPayment(this)">
+                    <div class="checkmark"><i class="uil uil-check"></i></div>
+                    <img src="https://cdn.xcashshop.com/media/file-1737143535-1lr723ga-file-1697904048-h9mmfcin-file-1674630337-mjtfi32n-dana-logo-3-1-1-1.png?w=1920&q=50">
+                    <h2>Rp 29.721</h2>
+                    <hr>
+                    <p>Dana</p>
+                </div>
+
+                <div class="payment-card" onclick="selectPayment(this)">
+                    <div class="checkmark"><i class="uil uil-check"></i></div>
+                    <img src="https://cdn.xcashshop.com/media/file-1737143585-erv2k7a5-file-1716490566-59n6q2s7-qris-dana-1-1-1.png?w=1920&q=50">
+                    <h2>Rp 28.610</h2>
+                    <hr>
+                    <p>Dana QR</p>
+                </div>
+
+                <div class="payment-card" onclick="selectPayment(this)">
+                    <div class="checkmark"><i class="uil uil-check"></i></div>
+                    <img src="https://cdn.xcashshop.com/media/file-1737143671-9mrhdvag-file-1697904171-eq3ej04i-file-1674630365-9kf6c65s-shopeepay-logo-2-1-1-1.png?w=1920&q=50">
+                    <h2>Rp 29.721</h2>
+                    <hr>
+                    <p>ShopeePay</p>
+                </div>
+
+                <div class="payment-card" onclick="selectPayment(this)">
+                    <div class="checkmark"><i class="uil uil-check"></i></div>
+                    <img src="https://cdn.xcashshop.com/media/file-1737143719-ohoqhbim-file-1716490570-eq7pf7gt-qris-shopepay-1-1-1.png?w=1920&q=50">
+                    <h2>Rp 28.610</h2>
+                    <hr>
+                    <p>ShopeePay QR</p>
+                </div>
+
+                <div class="payment-card" onclick="selectPayment(this)">
+                    <div class="checkmark"><i class="uil uil-check"></i></div>
+                    <img src="https://cdn.xcashshop.com/media/file-1737143801-oknbpv25-file-1716490577-j9nj9b4c-qris-link-aja-1-1.png?w=1920&q=50">
+                    <h2>Rp 28.610</h2>
+                    <hr>
+                    <p>LinkAja QR</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+            </div>
+
+            <div class="checkout-bar" id="checkoutBar">
+    <div class="checkout-content">
+        <div class="checkout-info">
+            <h4 id="selectedItem">Pilih item dulu</h4>
+            <p id="selectedPrice">Rp 0</p>
+        </div>
+        <button class="checkout-btn">Konfirmasi Pembelian →</button>
+    </div>
+</div>
+
+        </div>
+    </div>
+    </main>
+
+    
+
+    <script src="script.js"></script>
+</body>
+</html>

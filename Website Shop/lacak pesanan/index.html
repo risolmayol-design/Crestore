@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lacak Pesanan</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.2.0/css/line.css">
+    <link rel="icon" href="crestore-removebg-preview.png" type="image/png">
+</head>
+<body>
+     <header class="navbar">
+        <button class="menu-btn" onclick="openSidebar()">☰</button>
+        <div class="logo">
+            <img src="crestore-new2.png" alt="RisolShop">
+        </div>
+    </header>
+
+    <div class="overlay" id="overlay" onclick="closeSidebar()"></div>
+
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <div class="logo-sidebar">
+                <div class="grid">
+                <img src="crestore-new2.png" alt="RisolShop">
+            </div>
+        </div>
+        <button class="close-btn" id="close-btn" onclick="closeSidebar()">✕</button>
+    </div>
+        <ul>
+            <li><a href="/index.html"><i class="uil uil-home"></i>  Beranda</a></li>
+            <li><a href="/lacak pesanan/index.html"><i class="uil uil-search"></i>  Lacak Pesanan</a></li>
+            <li><a href="/lacak pesanan/index.html"><i class="uil uil-notes"></i>  Pusat Informasi</a></li>
+            <li><a href="/lacak pesanan/index.html"><i class="uil uil-globe"></i>  Cek Region Akun</a></li>
+        </ul>
+    </div>
+
+     <div class="notifikasi" id="notifikasi">
+            <div class="notif-header">
+                <button class="x-btn" id="x-btn" onclick="closeNotif()"><i class="uil uil-times-circle"></i></button>
+            </div>
+            <div class="notif-info">
+            <div class="icon">
+                <i class="uil uil-info-circle">
+                </i></div>
+            <div class="notif-teks">
+                <h5>Fitur ini sedang dalam tahap pengembangan</h5>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <div class="lacak-container">
+            <div class="lacak-pesanan">
+                <div class="lacak-text">
+                    <h4>LACAK PESANAN DENGAN NOMOR TELEPON</h4>
+                </div>
+                <div class="lacak-input">
+                    <input type="text" placeholder="Masukan Nomor Handphone mu cth:(081234567)">
+                    <button class="find" id="find" onclick="cariPesanan()">Cari Pesanan</button>
+                </div>
+            </div>
+        </div>
+
+       
+
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-info1">
+                <div class="risolshop-info">
+                    <div class="risolshop-info-img">
+                        <img src="crestore-new2.png" alt="Risolshop">
+                    </div>
+                    <div class="risolshop-shop-text">
+                        <p>Crestore adalah platform tepercaya untuk kebutuhan top-up <br>
+                            dan pembelian voucher digital berbagai game favorit. <br>
+                            Nikmati kemudahan transaksi, dukungan pelanggan responsif, <br> serta promo menarik setiap hari.</p>
+                    </div>
+                </div>
+                <div class="map-site">
+                    <h4>PETA SITUS</h4>
+                    <a href="">Beranda</a>
+                    <a href="">Lacak Pesanan</a>
+                    <a href="">Pusat Informasi</a>
+                    <a href="">Cek Region Akun</a>
+                </div>
+                <div class="another-items">
+                    <h4>TOP UP LAINNYA</h4>
+                    <a href="">Mobile Legends</a>
+                    <a href="">Free Fire</a>
+                    <a href="">Pubg Mobile</a>
+                    <a href="">Valorant</a>
+                </div>
+                <div class="social-media">
+                    <h4>IKUTI KAMI</h4>
+                    <div class="sosmed-icons">
+                        <a href=""><i class="uil uil-instagram"></i></a>
+                        <a href=""><i class="uil uil-discord"></i></a>
+                        <a href=""><i class="uil uil-youtube"></i></a>
+                    </div>
+                    <div class="help-center">
+                        <div class="text-help">
+                        <h4>BANTUAN PELANGGAN</h4>
+                        </div>
+                        <div class="btn-help">
+                            <a href="">Hubungi Kami <i class="uil uil-headphones"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div class="footer-info2">
+                <div class="copyright">
+                    <h4>© 2026 Crestore. All Rights Reserved.</h4>
+                    <a href="">Tentang kami</a>
+                </div>
+                <div class="line-vertical"></div>
+                <div class="snk">
+                    <h4><a href="">Syarat Dan Ketentuan</a></h4>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
